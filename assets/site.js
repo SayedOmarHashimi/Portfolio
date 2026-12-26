@@ -86,7 +86,7 @@
   /* ── Typewriter (home pane only) ───────────────────────────────── */
   var typed = document.getElementById('typed');
   if (typed) {
-    var roles = ['Business Analyst', 'MIS Graduate', 'Dashboard Builder', 'Market Researcher', 'Systems Analyst'];
+    var roles = ['Business Analyst', 'MIS Graduate', 'Dashboard Builder', 'Systems Analyst'];
     if (reduced) {
       typed.textContent = roles[0];
     } else {
